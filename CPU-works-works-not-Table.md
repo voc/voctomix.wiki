@@ -6,4 +6,4 @@ Resolution/Framerate  | Nr. of Sources | CPU                              | with
 1280x720@25fps        | 4x(2+1bg image)| Quad Hexa Opteron 8435 @2.6GHz   | no       | no           | markvandenborre/FOSDEM
 1280x720@25fps        | 3              | Intel i7 2640M @2.8GHz           | no       | yes          | markvandenborre/FOSDEM
 1920x1080@60fps       | 2              | Intel Core i9 7900X @ 3.3GHz     | yes      | yes          | gnarr
-1920x1080@60fps       | 2              | Intel Xeon 8124M (EC2 c5.9xlarge)| yes      | yes          | gnarr
+1920x1080@60fps       | 2              | Intel Xeon 8124M (EC2 c5.9xlarge)| no       | yes          | gnarr
